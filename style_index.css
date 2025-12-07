@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  background-color: rgb(34, 32, 32) !important;
+  font-family: Andale Mono, monospace !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.navbar-brand, .nav-link {
+  color: rgb(204, 137, 50) !important;
+  font-weight: 550;
+  font-size: 16pt;
+}
+
+.navbar-brand {
+  font-size: 20pt;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' fill='rgb(204,137,50)' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(204,137,50)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Карусель подстраиваем под твой дизайн */
+.carousel-item img {
+  height: 100vh; /* фиксируем высоту под экран */
+  object-fit: cover; /* чтобы картинка не растягивалась */
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: rgb(204, 137, 50); /* точки в твоём цвете */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(65%) sepia(50%) saturate(600%) hue-rotate(10deg); /* меняем цвет стрелок под твой стиль */
+}
+
+.btn-warning {
+  background-color: rgb(204, 137, 50);
+  border-color: rgb(204, 137, 50);
+}
+
+.btn-warning:hover {
+  background-color: rgb(204, 137, 50);
+  border-color: rgb(204, 137, 50);
+
+}
+
+.menu-carousel .carousel-item .image-container img {
+  width: 100%;       /* растягиваем на всю ширину колонки */
+  height: 250px;     /* фиксированная высота */
+  object-fit: cover; /* обрезаем края, не деформируя изображение */
+  border-radius: 5px; /* можно добавить скругление, если нужно */
+}
+
+.footer {
+  background-color: rgb(20, 19, 19); /* фон как у навигации */
+  width: 100%;
+}
+
+.footer a:hover i {
+  color: rgb(204,137,50); /* эффект при наведении */
+}
+
+.footer a:hover {
+  color: rgb(204,137,50); /* для ссылок навигации */
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}

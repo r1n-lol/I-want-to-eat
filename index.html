@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style_index.css">
+    
+    <title>Главная страница</title>
+    
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg" style="background-color: rgb(20, 19, 19); border-radius: 5px;">
+    <div class="container-fluid">
+
+      <!-- Лого -->
+      <a class="navbar-brand nav-logo" href="#">
+        Хочу кушац!
+      </a>
+
+      <!-- Кнопка для мобильных (гамбургер) -->
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Навигация -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item me-5" ><a href="#menu-section" class="nav-link nav_botton">Меню</a></li>
+          <li class="nav-item me-5"><a href="bron.html" class="nav-link nav_botton">Бронирование</a></li>
+          <li class="nav-item me-5"><a href="prosmotr_bron.html" class="nav-link nav_botton">Просмотр бронирования</a></li>
+          <li class="nav-item me-5"><a href="authorization.html" class="nav-link nav_botton">Вход</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+<!-- Карусель -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Индикаторы (точки) -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Слайды -->
+<div class="carousel-inner">
+
+  <!-- Слайд 1 -->
+<div class="carousel-item active">
+  <img src="imag/photoииjpg.jpg" class="d-block w-100" alt="Слайд 1">
+  <div class="carousel-caption d-flex flex-column justify-content-start align-items-center" style="top: 30%;">
+    <h1 class="text-white fs-1">Добро пожаловать в "Хочу кушац!"</h1>
+    <p class="text-white mt-2 fs-5">Самые вкусные блюда прямо для вас</p>
+    <a href="bron.html" class="btn btn-warning mt-3">Забронировать</a>
+  </div>
+</div>
+
+  <!-- Слайд 2 -->
+<div class="carousel-item">
+  <img src="imag/vzcj.jpg" class="d-block w-100" alt="Слайд 2">
+  <div class="carousel-caption d-flex flex-column justify-content-start align-items-center" style="top: 30%;">
+    <h1 class="text-white fs-1">Вкусная еда рядом с вами</h1>
+    <p class="text-white mt-2 fs-5">Только свежее мясо!</p>
+    <a href="bron.html" class="btn btn-warning mt-3">Забронировать</a>
+  </div>
+</div>
+
+</div>
+
+  <!-- Кнопки переключения -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<section class="menu-carousel py-5">
+<div class="container-fluid px-0 full-width-carousel">
+  <h2 id="menu-section" class="text-center mb-4" style="color: rgb(204, 137, 50) ; ">Меню</h2>
+      <div
+        id="threeItemCarousel"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+      >
+        <!-- Индикаторы -->
+        <div class="carousel-indicators carousel-indicators-custom justify-content-center">
+          <button
+            type="button"
+            data-bs-target="#threeItemCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#threeItemCarousel"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#threeItemCarousel"
+            data-bs-slide-to="2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#threeItemCarousel"
+            data-bs-slide-to="3"
+          ></button>
+        </div>
+
+        <!-- Слайды -->
+        <div class="carousel-inner">
+          <!-- Слайд 1 (1-2-3) -->
+          <div class="carousel-item active mb-4">
+            <div class="row g-4 justify-content-center mb-5">
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/5-stejk-nyu-jork-na-.jpg"
+                    alt="Image 1"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из говядины</p>
+                  
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/свинина.jfif"
+                    alt="Image 2"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из свинины</p>                  
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/курица.jpg"
+                    alt="Image 3"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из курицы</p>  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Слайд 2 (2-3-4) -->
+          <div class="carousel-item mb-4">
+            <div class="row g-4 justify-content-center mb-5">
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/свинина.jfif"
+                    alt="Image 2"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из свинины</p>                  
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/курица.jpg"
+                    alt="Image 3"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из курицы</p>                  
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/ребра.jfif"
+                    alt="Image 4"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Ребра ягненка</p> 
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Слайд 3 (3-4-1) -->
+          <div class="carousel-item mb-4">
+            <div class="row g-4 justify-content-center mb-5">
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/курица.jpg"
+                    alt="Image 3"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из курицы</p> 
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/ребра.jfif"
+                    alt="Image 4"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Ребра ягненка</p> 
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/5-stejk-nyu-jork-na-.jpg"
+                    alt="Image 1"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из говядины</p>                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Слайд 4 (4-1-2) -->
+          <div class="carousel-item mb-5">
+            <div class="row g-4 justify-content-center mb-5">
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/ребра.jfif"
+                    alt="Image 4"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Ребра ягненка</p> 
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/5-stejk-nyu-jork-na-.jpg"
+                    alt="Image 1"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из говядины</p>                  
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-10">
+                <div class="image-container">
+                  <img
+                    src="imag/свинина.jfif"
+                    alt="Image 2"
+                  />
+                      <p class="menu-caption text-white mt-2 text-center">Стейк из свинины</p>                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+<!-- Футер -->
+<footer class="footer mt-5">
+  <div class="container py-5">
+    <div class="row">
+
+      <!-- Левая часть: информация о ресторане -->
+      <div class="col-md-4 mb-4 mb-md-0 text-center text-md-start">
+        <h5 style="color: rgb(204,137,50); font-weight: 600;">Хочу кушац!</h5>
+        <p style="color: white; margin: 0;">г. Москва, ул. Вкусная, 12</p>
+        <p style="color: white; margin: 0;">Телефон: +7 (495) 123-45-67</p>
+        <p style="color: white; margin: 0;">Режим работы: Пн-Вс 10:00 - 22:00</p>
+      </div>
+
+      <!-- Центр: быстрые ссылки -->
+      <div class="col-md-4 mb-4 mb-md-0 text-center">
+        <h5 style="color: rgb(204,137,50); font-weight: 600;">Навигация</h5>
+        <a href="#menu-section" class="text-decoration-none" style="color: white; display: block; margin: 5px 0;">Меню</a>
+        <a href="bron.html" class="text-decoration-none" style="color: white; display: block; margin: 5px 0;">Бронирование</a>
+        <a href="prosmotr_bron.html" class="text-decoration-none" style="color: white; display: block; margin: 5px 0;">Просмотр брони</a>
+        <a href="authorization.html" class="text-decoration-none" style="color: white; display: block; margin: 5px 0;">Вход</a>
+      </div>
+
+      <!-- Правая часть: соцсети и создатели -->
+      <div class="col-md-4 text-center text-md-end">
+        <h5 style="color: rgb(204,137,50); font-weight: 600;">Соцсети</h5>
+        <a href="#" class="text-decoration-none text-white me-2"><i class="bi bi-facebook" style="font-size: 24px;"></i></a>
+        <a href="#" class="text-decoration-none text-white me-2"><i class="bi bi-instagram" style="font-size: 24px;"></i></a>
+        <a href="#" class="text-decoration-none text-white"><i class="bi bi-twitter" style="font-size: 24px;"></i></a>
+
+        <p style="color: white; margin-top: 15px;">Создатели сайта: Яковлева Марина и Виктория Мязина</p>
+      </div>
+
+    </div>
+
+    <!-- Нижняя часть с дополнительной информацией -->
+    <div class="row mt-4">
+      <div class="col text-center">
+        <p style="color: white; margin: 0;">Все права защищены. Любая перепечатка материалов сайта запрещена без согласия администрации.</p>
+        <p style="color: white; margin: 0;">Мы используем только свежие продукты и следим за качеством блюд.</p>
+        <p style="color: white; margin: 0;">Следите за нашими новостями в социальных сетях!</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Подключение Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

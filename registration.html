@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styls_registration.css">
+    <title>Регистрация</title>
+</head>
+
+<body>
+    <header>
+           <div class="nav_row">
+               <nav>
+                    <a href="index.html">
+                      <button class="nav">Хочу кушац!</button>
+                   </a>
+               </nav>
+            </div>
+    </header>
+
+    <div class="center">
+
+    <div class="main">
+
+
+        <span>
+            <h1 >Регистрация</h1>
+        </span>
+        <form action="server.php" method="POST">
+
+            <div class="medium">
+
+
+                <input type="text" id="login" placeholder="Логин " name="login" required><br><br>
+
+                <input type="text" id="username" placeholder="ФИО " name="username" required><br><br>
+
+                <input type="email" id="email" placeholder="Электронная почта" name="email" required><br><br>
+
+                <input type="password" id="password" placeholder="Пароль" name="password" required><br><br>
+
+                <input type="tel" id="phone" placeholder="Телефон" name="phone" pattern="^\+7\s?\(?\d{3}\)?\s?\d{3}-?\d{2}-?\d{2}$"><br><br>
+
+
+
+
+                <div class="conteiner">
+
+                    <button class="gray" type="reset">Сбросить</button> <br>
+                   <a href="index.html"><button class="blue" type="button">Регистрация </button></a> 
+
+                </div>
+                <div class="akk">Уже есть аккаунт?</div>
+                <a href="authorization.html" class="link">Войти</a>
+
+
+            </div>
+
+    </div>
+</div>
+    </form>
+</body>
+
+</html>
